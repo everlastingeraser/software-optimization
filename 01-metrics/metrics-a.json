@@ -1,0 +1,260 @@
+{
+  "stage": 1,
+  "dataset": "matrix-2048-mod251-v1",
+  "instance": "6-1797687343743318057",
+  "pid": 6,
+  "config": {
+    "workers": 1,
+    "matrix_storage": "per_worker",
+    "scan_order": "columns"
+  },
+  "accepted": false,
+  "reference": {
+    "side": 32,
+    "passes": 1,
+    "sum": 125660
+  },
+  "low": {
+    "clients": 1,
+    "waves": 5,
+    "attempts": 5,
+    "errors": 0,
+    "ok_rps": 8.199210645592727,
+    "p95_ok_ms": 121.285,
+    "elapsed_s": 0.6098148,
+    "cpu_ms": 10.0,
+    "utilization": 0.9864692591914791,
+    "server_before": {
+      "active": 0,
+      "busy_ns": 166019560,
+      "completed": 1,
+      "config": {
+        "workers": 1,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "6-1797687343743318057",
+      "peak_active": 1,
+      "pid": 6,
+      "ready": true,
+      "refused": 0,
+      "uptime_ns": 245788489,
+      "width": 2048
+    },
+    "server_after": {
+      "active": 0,
+      "busy_ns": 767583114,
+      "completed": 6,
+      "config": {
+        "workers": 1,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "6-1797687343743318057",
+      "peak_active": 1,
+      "pid": 6,
+      "ready": true,
+      "refused": 0,
+      "uptime_ns": 855603289,
+      "width": 2048
+    },
+    "samples": [
+      {
+        "wave": 1,
+        "status": 200,
+        "client_ms": 121.19,
+        "sum": 125660,
+        "scan_ns": 5057
+      },
+      {
+        "wave": 2,
+        "status": 200,
+        "client_ms": 121.285,
+        "sum": 125660,
+        "scan_ns": 5598
+      },
+      {
+        "wave": 3,
+        "status": 200,
+        "client_ms": 120.972,
+        "sum": 125660,
+        "scan_ns": 5367
+      },
+      {
+        "wave": 4,
+        "status": 200,
+        "client_ms": 121.133,
+        "sum": 125660,
+        "scan_ns": 7070
+      },
+      {
+        "wave": 5,
+        "status": 200,
+        "client_ms": 121.172,
+        "sum": 125660,
+        "scan_ns": 5668
+      }
+    ]
+  },
+  "burst": {
+    "clients": 4,
+    "waves": 5,
+    "attempts": 20,
+    "errors": 15,
+    "ok_rps": 8.101863997146122,
+    "p95_ok_ms": 121.992,
+    "elapsed_s": 0.617141932,
+    "cpu_ms": 0.0,
+    "utilization": 0.9790169710911817,
+    "server_before": {
+      "active": 0,
+      "busy_ns": 767583114,
+      "completed": 6,
+      "config": {
+        "workers": 1,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "6-1797687343743318057",
+      "peak_active": 1,
+      "pid": 6,
+      "ready": true,
+      "refused": 0,
+      "uptime_ns": 856017799,
+      "width": 2048
+    },
+    "server_after": {
+      "active": 0,
+      "busy_ns": 1371775539,
+      "completed": 11,
+      "config": {
+        "workers": 1,
+        "matrix_storage": "per_worker",
+        "scan_order": "columns"
+      },
+      "dataset": "matrix-2048-mod251-v1",
+      "instance": "6-1797687343743318057",
+      "peak_active": 1,
+      "pid": 6,
+      "ready": true,
+      "refused": 15,
+      "uptime_ns": 1473159731,
+      "width": 2048
+    },
+    "samples": [
+      {
+        "wave": 1,
+        "status": 503,
+        "client_ms": 0.858
+      },
+      {
+        "wave": 1,
+        "status": 503,
+        "client_ms": 0.813
+      },
+      {
+        "wave": 1,
+        "status": 200,
+        "client_ms": 121.687,
+        "sum": 125660,
+        "scan_ns": 5628
+      },
+      {
+        "wave": 1,
+        "status": 503,
+        "client_ms": 1.227
+      },
+      {
+        "wave": 2,
+        "status": 503,
+        "client_ms": 1.092
+      },
+      {
+        "wave": 2,
+        "status": 200,
+        "client_ms": 121.992,
+        "sum": 125660,
+        "scan_ns": 5288
+      },
+      {
+        "wave": 2,
+        "status": 503,
+        "client_ms": 1.397
+      },
+      {
+        "wave": 2,
+        "status": 503,
+        "client_ms": 1.476
+      },
+      {
+        "wave": 3,
+        "status": 503,
+        "client_ms": 1.066
+      },
+      {
+        "wave": 3,
+        "status": 200,
+        "client_ms": 121.566,
+        "sum": 125660,
+        "scan_ns": 7271
+      },
+      {
+        "wave": 3,
+        "status": 503,
+        "client_ms": 0.865
+      },
+      {
+        "wave": 3,
+        "status": 503,
+        "client_ms": 0.942
+      },
+      {
+        "wave": 4,
+        "status": 503,
+        "client_ms": 0.813
+      },
+      {
+        "wave": 4,
+        "status": 200,
+        "client_ms": 121.785,
+        "sum": 125660,
+        "scan_ns": 5529
+      },
+      {
+        "wave": 4,
+        "status": 503,
+        "client_ms": 0.679
+      },
+      {
+        "wave": 4,
+        "status": 503,
+        "client_ms": 1.091
+      },
+      {
+        "wave": 5,
+        "status": 503,
+        "client_ms": 0.896
+      },
+      {
+        "wave": 5,
+        "status": 503,
+        "client_ms": 0.491
+      },
+      {
+        "wave": 5,
+        "status": 503,
+        "client_ms": 0.746
+      },
+      {
+        "wave": 5,
+        "status": 200,
+        "client_ms": 121.719,
+        "sum": 125660,
+        "scan_ns": 5548
+      }
+    ]
+  }
+}
