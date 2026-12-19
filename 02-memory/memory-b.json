@@ -1,0 +1,104 @@
+{
+  "stage": 2,
+  "dataset": "matrix-2048-mod251-v1",
+  "instance": "7-1797687638989355787",
+  "pid": 7,
+  "config": {
+    "workers": 4,
+    "matrix_storage": "shared",
+    "scan_order": "columns"
+  },
+  "accepted": true,
+  "previous_sha256": "8142c46d7be2cf15005b1a9315fdebd38f2b4359d33fc5be1770cf2929f27017",
+  "baseline_sha256": "4e7bd8e35686831f0c51bcb9355ec64a5cf183fda0c0de85c698707432d17fd8",
+  "cold": {
+    "VmSize": 1231612,
+    "VmRSS": 6256,
+    "RssAnon": 1140,
+    "Rss": 6256,
+    "Pss": 3792,
+    "Private_Dirty": 1140,
+    "minflt": 675,
+    "majflt": 0
+  },
+  "touched": {
+    "VmSize": 1232188,
+    "VmRSS": 23704,
+    "RssAnon": 18592,
+    "Rss": 23704,
+    "Pss": 21242,
+    "Private_Dirty": 18592,
+    "minflt": 5115,
+    "majflt": 0
+  },
+  "warm": {
+    "VmSize": 1232188,
+    "VmRSS": 23780,
+    "RssAnon": 18668,
+    "Rss": 23780,
+    "Pss": 21318,
+    "Private_Dirty": 18668,
+    "minflt": 5135,
+    "majflt": 0
+  },
+  "clients": 4,
+  "first_wave": [
+    {
+      "status": 200,
+      "client_ms": 130.055,
+      "sum": 125660,
+      "scan_ns": 5008
+    },
+    {
+      "status": 200,
+      "client_ms": 130.114,
+      "sum": 125660,
+      "scan_ns": 3145
+    },
+    {
+      "status": 200,
+      "client_ms": 130.395,
+      "sum": 125660,
+      "scan_ns": 2714
+    },
+    {
+      "status": 200,
+      "client_ms": 130.887,
+      "sum": 125660,
+      "scan_ns": 3915
+    }
+  ],
+  "second_wave": [
+    {
+      "status": 200,
+      "client_ms": 121.553,
+      "sum": 125660,
+      "scan_ns": 5739
+    },
+    {
+      "status": 200,
+      "client_ms": 121.586,
+      "sum": 125660,
+      "scan_ns": 3144
+    },
+    {
+      "status": 200,
+      "client_ms": 121.093,
+      "sum": 125660,
+      "scan_ns": 3005
+    },
+    {
+      "status": 200,
+      "client_ms": 121.273,
+      "sum": 125660,
+      "scan_ns": 3536
+    }
+  ],
+  "rss_gain_kib": 17448,
+  "budget_kib": 24576,
+  "reference": {
+    "side": 2048,
+    "passes": 1,
+    "sum": 524280621
+  }
+}
